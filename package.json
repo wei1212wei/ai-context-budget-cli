@@ -1,0 +1,17 @@
+{
+  "name": "ai-context-budget-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 18+ CLI auditing repo LLM token budgets, AI agent rule bloat (AGENTS.md/CLAUDE.md/SKILL.md/.mdc), 2026 API input costs, and accidental secret leaks.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "ctx-budget": "./bin/ctx-budget.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "audit": "node bin/ctx-budget.mjs . --max-rules-tokens 3000 --fail-on-secret",
+    "test": "node --test test/audit.test.mjs"
+  }
+}
